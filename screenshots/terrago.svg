@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="TerraGo mountain passport stamp">
+<defs><clipPath id="stamp"><circle cx="64" cy="64" r="53"/></clipPath></defs>
+<circle cx="64" cy="64" r="62" fill="#073f3c" stroke="#6bd8ba" stroke-width="3"/>
+<g clip-path="url(#stamp)">
+<path fill="#ffe3a1" d="M0 0h128v128H0z"/>
+<circle cx="85" cy="43" r="17" fill="#ff9955"/>
+<path fill="#49ad98" d="M0 83 44 32 75 68 97 49 128 80V128H0Z"/>
+<path fill="#fff9e3" d="m29 49 15-17 15 18-10-4-6 5-5-5z"/>
+<path fill="#08675e" d="M0 62Q49 107 128 58V128H0Z"/>
+<path fill="#073f3c" d="M0 96Q65 60 128 100V128H0Z"/>
+<path d="M29 82Q66 116 103 69" fill="none" stroke="#ffdf8d" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 7"/>
+<circle cx="29" cy="82" r="4" fill="#fff9e3"/><circle cx="103" cy="69" r="4" fill="#fff9e3"/>
+</g></svg>
