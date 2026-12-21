@@ -16,11 +16,19 @@
 
 Enter a traveler name, then search for **Cairo**. Open Egypt to see its flag, languages, currency and population. Tap the heart to save it for later, or add a stamp to your passport. Can you recognize the Egyptian flag in a quiz?
 
-| Welcome | Explore | My passport |
-| :---: | :---: | :---: |
-| ![Traveler name form](screenshots/welcome.png) | ![Search countries and capitals](screenshots/explore.png) | ![Collected country stamps](screenshots/passport.png) |
+### Light mode
 
-*Screenshots captured in Flutter widget tests.*
+| Welcome | Explore | Country details |
+| :---: | :---: | :---: |
+| ![Traveler name form](screenshots/welcome.png) | ![Searching for Cairo returns Egypt](screenshots/explore.png) | ![Egypt's capital, languages, currency and population](screenshots/details.png) |
+
+### Dark mode
+
+| Favorites | Passport | Flag quiz |
+| :---: | :---: | :---: |
+| ![Eight favorite countries with their capitals](screenshots/favorites.png) | ![Nine stamps in Rayan's passport](screenshots/passport-dark.png) | ![Identify the flag from four choices](screenshots/quiz.png) |
+
+*Captured from Flutter widgets with sample traveler data at 390 × 820.*
 
 - **Explore offline.** Browse the built-in catalog by continent, country or capital. An internet connection adds 2024 population figures from the World Bank.
 - **Keep your progress.** Your name, favorites, stamps and light or dark theme stay on your device. No account is required.
